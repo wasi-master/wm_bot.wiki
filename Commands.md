@@ -127,7 +127,7 @@ Sends [Waifu](https://www.dictionary.com/e/fictional-characters/waifu) pictures<
 
 ----------------------------------
 
-### calc <formula>
+### calc \<formula\>
 
 Evaluate math expressions.
 
@@ -153,26 +153,26 @@ Can I shoot something now? Or climb some stairs? SOMETHING exciting? (has 500+ t
 
 ----------------------------------
 
-### regex <regex> <text>
+### regex \<regex\> \<text\>
 
 Matches text to the regex provided
 
 ![Command Example](https://i.imgur.com/Tab4FUF.gif)
 
 
-### json <json_string>
+### json \<json_string\>
 
 Formats the given json string
 
 ![Command Example](https://i.imgur.com/vsABmqr.gif)
 
 
-### diff <first> <second>
+### diff \<first\> \<second\>
 
 Sends the unified todifference between first and second<br>Note: if the text is small or the difference is not very large you should use the `ndiff` command
 
 ***Aliases:*** `difference`, `dif`
-### ndiff <first> <second>
+### ndiff \<first\> \<second\>
 
 Sends the only difference between first and second<br>Note: there is another diff command that can be used instead for<br>large texts and difference between multiple lines
 
@@ -180,7 +180,7 @@ Sends the only difference between first and second<br>Note: there is another dif
 ### stackoverflow
 
 ***Aliases:*** `so`
-### pypi <package_name>
+### pypi \<package_name\>
 
 Gets information about the specified pypi package
 
@@ -189,7 +189,7 @@ Gets information about the specified pypi package
 ![Command Example](https://i.imgur.com/5MdrujN.gif)
 
 
-### pypi_search <package_search>
+### pypi_search \<package_search\>
 
 Searches pypi andreturns top 100 results
 
@@ -200,32 +200,32 @@ Searches pypi andreturns top 100 results
 ![Command Example](https://i.imgur.com/xQK85rO.gif)
 
 
-### crates <package_name>
+### crates \<package_name\>
 
 Searches crates for rust packages
 
 ***Aliases:*** `crt`, `cargo`
-### rubygem <package_name>
+### rubygem \<package_name\>
 
 Searches rubygems for ruby packages
 
 ***Aliases:*** `gem`, `rg`
-### github <repo>
+### github \<repo\>
 
 Shows information about a GitHub repository
 
 ***Aliases:*** `gh`
-### npm <package_name>
+### npm \<package_name\>
 
 Searches npm for node packages
-### rtfs <search>
+### rtfs \<search\>
 
 Gets the source for an object from the discord.py library
 ## Colors
 
 ----------------------------------
 
-### color <color>
+### color \<color\>
 
 Sends information about a color<br>The following formats are accepted:<br><br>- `0x<hex>`<br>- `#<hex>`<br>- `0x#<hex>`<br>- `rgb(<number>, <number>, <number>)`<br>- All the colors mentioned in https://gist.github.com/Soheab/d9cf3f40e34037cfa544f464fc7d919e#colours
 
@@ -252,12 +252,12 @@ Generates a random color.<br>Note: This is not fully random, but it is random en
 Command for encoding and decoding text from and to [base64](https://en.wikipedia.org/wiki/Base64)
 
 ***Aliases:*** `b64`
-### binary <text>
+### binary \<text\>
 
 Converts text to binary, can take both a number or a string
 
 ***Aliases:*** `bin`
-### unbinary <binary_number>
+### unbinary \<binary_number\>
 
 Converts binary to text, the input needs to be encoded in binary format
 
@@ -266,14 +266,14 @@ Converts binary to text, the input needs to be encoded in binary format
 
 ----------------------------------
 
-### lyrics <song_name>
+### lyrics \<song_name\>
 
 Sends the lyrics of a song
 
 ***Aliases:*** `lrc`
 
 ***Required Bot Permissions:*** This command requires the bot to have following permission(s): `Use External Emojis`
-### pokedex <pokemon>
+### pokedex \<pokemon\>
 
 Sends the details about a [pokemon](https://en.wikipedia.org/wiki/Pok%C3%A9mon)
 
@@ -290,34 +290,34 @@ Sends statistics about the corona virus situation of a country<br>The area defau
 Sends a random fact
 
 ***Aliases:*** `randomfact`, `rf`, ` f`
-### movie <query>
+### movie \<query\>
 
 See details about a movie
 
 Sends information about a movie
-### screenshot <website>
+### screenshot \<website\>
 
 Sends the screenshot of a website
 
 ***Aliases:*** `ss`
-### gender <name>
+### gender \<name\>
 
 Get the gender of the person with the name specified
-### weather <location>
+### weather \<location\>
 
 Sends the weather information of a specific location
 ## English
 
 ----------------------------------
 
-### define <word>
+### define \<word\>
 
 Sends the definition of a word
 
 ***Aliases:*** `def`, `df`
 
 ***Required Bot Permissions:*** This command requires the bot to have following permission(s): `Use External Emojis`
-### translate [lang] <text>
+### translate [lang] \<text\>
 
 Translates a text to another language if specified, defaults to English
 
@@ -336,7 +336,7 @@ Sends all details about a randomly generated person that does not exist.
 Who can catch the cookie first?
 
 ***Aliases:*** `co`
-### nevergonnagiveyouup <whotogiveup>
+### nevergonnagiveyouup \<whotogiveup\>
 
 Textual rickroll, sends the rickroll lyrics with the name being the person specified
 
@@ -346,7 +346,7 @@ Textual rickroll, sends the rickroll lyrics with the name being the person speci
 Sends the last deleted message in the channel, can be unavailable
 
 ***Server Only:*** This command can only be used in a server
-### imagine <thing>
+### imagine \<thing\>
 
 Tells you if the bot can imagine the thing
 ### cakeday
@@ -360,7 +360,7 @@ Gives a random advice
 ### topic
 
 Gives a random topic to discuss
-### brawlstarsmap <provided_map>
+### brawlstarsmap \<provided_map\>
 
 ***Aliases:*** `bsm`, `bsmap`, `map`
 ### groot
@@ -404,7 +404,7 @@ The bot will send the name of every emoji reacted to the bot's message
 
 ----------------------------------
 
-### qrcode <text>
+### qrcode \<text\>
 
 Converts the given text to a [qr code](https://en.wikipedia.org/wiki/QR_code)
 
@@ -417,11 +417,11 @@ Converts the given text to a [qr code](https://en.wikipedia.org/wiki/QR_code)
 
 ***Aliases:*** `circle`, `round`, `circular`
 ### pixel [member]
-### allmyhomiesuse <bad> <good>
+### allmyhomiesuse \<bad\> \<good\>
 
 ***Aliases:*** `amhu`
-### retromeme <top> <bottom> [url]
-### modernmeme <top> <bottom> [url]
+### retromeme \<top\> \<bottom\> [url]
+### modernmeme \<top\> \<bottom\> [url]
 ### america [member]
 ### triggered [member]
 ### colors [member]
@@ -443,22 +443,22 @@ Converts the given text to a [qr code](https://en.wikipedia.org/wiki/QR_code)
 
 ***Aliases:*** `hitler`, `wth`
 ### wanted [member]
-### youtubecomment <member> <text>
+### youtubecomment \<member\> \<text\>
 
 ***Aliases:*** `ytcomment`
-### discord <member> <text>
+### discord \<member\> \<text\>
 ### jail [member]
 ### pride [flag=gay] [member]
 ### trash [member]
 ### magik [member]
 ### paint [member]
-### captcha <text> [member]
-### clyde <message>
+### captcha \<text\> [member]
+### clyde \<message\>
 ### stickbug [member]
-### changemymind <message>
+### changemymind \<message\>
 
 ***Aliases:*** `cmm`
-### phcomment <member> <message>
+### phcomment \<member\> \<message\>
 
 ***Aliases:*** `phc`, `pornhubcomment`
 ### iphone [member]
@@ -469,7 +469,7 @@ Converts the given text to a [qr code](https://en.wikipedia.org/wiki/QR_code)
 
 ----------------------------------
 
-### inviteinfo <invite>
+### inviteinfo \<invite\>
 
 Get information about an invite
 
@@ -479,12 +479,12 @@ Get information about an invite
 See information about a specific channel.
 
 ***Aliases:*** `ci`, `chi`
-### roleinfo <role>
+### roleinfo \<role\>
 
 See information about a role
 
 ***Aliases:*** `ri`, `rlinf`
-### emojiinfo <emoji>
+### emojiinfo \<emoji\>
 
 Shows info about a emoji
 
@@ -505,32 +505,32 @@ Let's play MadLibs!
 Sends the first message in a specified channel, defaults to the current channel
 
 ***Aliases:*** `fm`
-### rawembed <message>
+### rawembed \<message\>
 
 Shows raw embed json of a message gotten from the discord API
 
 ***Aliases:*** `re`
-### rawjson <message>
+### rawjson \<message\>
 
 Shows raw json of a message gotten from the discord API
 
 ***Aliases:*** `rj`
-### rawchannel <channel>
+### rawchannel \<channel\>
 
 Shows raw json of a channel gotten from the discord API
 
 ***Aliases:*** `rch`
-### getemojis <msg>
+### getemojis \<msg\>
 
 Gets all the emojis from a specified message and returns them in a zip file
 
 ***Aliases:*** `gm`
-### rawprofile <user>
+### rawprofile \<user\>
 
 Shows raw json of a user's profile gotten from the discord API
 
 ***Aliases:*** `rawuser`, `rs`
-### rawmessage <message>
+### rawmessage \<message\>
 
 See a raw version of a message<br><br>For example if someone sends a cool text formatted with bold/italics and stuff and you wanna copy it but keep the formatting
 
@@ -545,7 +545,7 @@ See a list of top active users in a channel
 
 ----------------------------------
 
-### commandsearch <cmd>
+### commandsearch \<cmd\>
 
 Search for a command in the bot
 
@@ -571,7 +571,7 @@ Get a invite link to the bot's support server
 Lists some general stats about the bot.
 
 ***Aliases:*** `info`
-### suggest <suggestion>
+### suggest \<suggestion\>
 
 ***Aliases:*** `sug`, `suggestion`, `rep`, `report`
 ### source [command]
@@ -616,12 +616,12 @@ Shows this message
 
 ----------------------------------
 
-### say [channel] <text>
+### say [channel] \<text\>
 
 Says what you want the bot to say.<br><br>If channel is specified then says the thing in that channel, if it is not specified then uses the current channel<br>you can't mention people in the message
 
 ***Aliases:*** `speak`, `echo`, `s`
-### websiteping <url>
+### websiteping \<url\>
 
 ***Aliases:*** `webping`, `pingweb`, `wp`, `pw`
 ### timing [time=10]
@@ -633,19 +633,19 @@ Test your timing!<br><br>As soon as the message shows, click on the reaction aft
 
 ----------------------------------
 
-### kick <member> [reason]
+### kick \<member\> [reason]
 
 Kicks a member from the server.
 
 ***Required Permissions:*** This command requires the following permission(s) to use: `Kick Members`
-### nick <member> <nick>
+### nick \<member\> \<nick\>
 
 Changes the nickname of a person
 
 ***Aliases:*** `setnick`, `setnickname`, `nickname`, `changenickname`, `chnick`
 
 ***Required Permissions:*** This command requires the following permission(s) to use: `Manage Nicknames`
-### ban <member> [reason]
+### ban \<member\> [reason]
 
 Bans a member from the server.
 
@@ -657,12 +657,12 @@ Shows the recent bans, who banned them and why
 ***Aliases:*** `rb`
 
 ***Required Permissions:*** This command requires the following permission(s) to use: `View Audit Log`
-### unban <user>
+### unban \<user\>
 
 Bans a user by their name#discriminator or their name or their id
 
 ***Required Permissions:*** This command requires the following permission(s) to use: `Ban Members`
-### prune <amount>
+### prune \<amount\>
 
 Removes messages from the current server.
 
@@ -671,10 +671,10 @@ Removes messages from the current server.
 ***Required Permissions:*** This command requires the following permission(s) to use: `Manage Messages`
 
 ***Server Only:*** This command can only be used in a server
-### mute <user> [reason]
+### mute \<user\> [reason]
 
 Mutes a user with a optional reason<br><br>If the guild has a muted role then it uses that role and if not, creates a muted role
-### unmute <user>
+### unmute \<user\>
 
 Unmutes a muted member
 
@@ -686,7 +686,7 @@ Change the current slowmode of the channel,<br><br>The slowmode and channel are 
 ***Aliases:*** `sd`
 
 ***Required Permissions:*** This command requires the following permission(s) to use: `Manage Channels`
-### role <member> <role>
+### role \<member\> \<role\>
 
 Changes roles for a member<br><br>Removes if he has the role, adds the role if not
 
@@ -724,12 +724,12 @@ Unocks a channel,<br><br>it allows permission to send messages in a channel for 
 ***Aliases:*** `unlck`, `ulk`
 
 ***Required Permissions:*** This command requires the following permission(s) to use: `Manage Channels`
-### block <user>
+### block \<user\>
 
 Blocks a user from chatting in current channel.
 
 ***Required Permissions:*** This command requires the following permission(s) to use: `Manage Channels`
-### unblock <user>
+### unblock \<user\>
 
 Unblocks a previously blocked user from the channel
 
@@ -751,7 +751,7 @@ This makes the bot leave the server
 Shuts the bot down
 
 ***Aliases:*** `shutup`
-### blockfromusingthebot <task>
+### blockfromusingthebot \<task\>
 
 Blocks the specified user from using the bot.
 
@@ -761,12 +761,12 @@ Blocks the specified user from using the bot.
 Re-invokes the command gotten from the message<br><br>You can also reply to the message to get the command from it
 
 ***Aliases:*** `rein`
-### get <url>
+### get \<url\>
 
 Returns the response from the specified website url
 
 ***Aliases:*** `curl`
-### eval <cmd>
+### eval \<cmd\>
 
 Evaluates input.<br>Input is interpreted as newline seperated statements.<br>If the last statement is an expression, that is the return value.<br>Usable globals:<br>- `bot`: the bot instance<br>- `discord`: the discord module<br>- `commands`: the discord.ext.commands module<br>- `ctx`: the invokation context<br>- `__import__`: the builtin `__import__` function<br>Such that `>eval 1 + 1` gives `2` as the result.<br>The following invokation will cause the bot to send the text '9'<br>to the channel of invokation and return '3' as the result of evaluating<br>>eval ```<br>a = 1 + 2<br>b = a * 2<br>await ctx.send(a + b)<br>a<br>```
 
@@ -778,12 +778,12 @@ Evaluates input.<br>Input is interpreted as newline seperated statements.<br>If 
 ### choosebestof [times] [choices...]
 
 Chooses between multiple choices N times.
-### 8ball <question>
+### 8ball \<question\>
 
 The user asks a yes-no question to the ball, then the bot reveals an answer.
 
 ***Aliases:*** `eightball`, `eight ball`, `question`, `answer`, `8b`
-### choose <choices>
+### choose \<choices\>
 
 Chooses a random item from a list of items.
 
@@ -797,7 +797,7 @@ Sends a random command for you to try
 
 ----------------------------------
 
-### subreddit <subreddit> [post_filter]
+### subreddit \<subreddit\> [post_filter]
 
 Gets a random post from a subreddit<br><br>you can pass a optional post_filter that is either hot or top.<br>so a command with hot as the post_filter would look like<br>`subreddit r/memes hot`
 
@@ -806,12 +806,12 @@ Gets a random post from a subreddit<br><br>you can pass a optional post_filter t
 
 ----------------------------------
 
-### wikipedia <search_term>
+### wikipedia \<search_term\>
 
 Searches wikipedia for specific search term
 
 ***Aliases:*** `wiki`, `searchwiki`
-### google <search_term>
+### google \<search_term\>
 
 Searches google for specific search term
 
@@ -826,29 +826,29 @@ Sends the image of a fake person generated by AI
 Sends a random image, if vertical is True, sends a vertical image
 
 ***Aliases:*** `randomimage`, `rndi`, `randompicture`, `randompic`, `rp`
-### image <search_term>
+### image \<search_term\>
 
 Searched google for the image, uses [google image search](https://images.google.com)
 
 ***Aliases:*** `imagesearch`, `is`, `i`
-### youtube <text>
+### youtube \<text\>
 
 Searches youtube for specific title
 
 ***Aliases:*** `yt`
-### gif <query>
+### gif \<query\>
 
 Sends a gif from tenor
 
 ***Aliases:*** `tenor`
-### youtubeinfo <video_url>
+### youtubeinfo \<video_url\>
 
 ***Aliases:*** `yti`, `ytinfo`, `youtubei`, `videoinfo`, `youtubevideoinfo`, `ytvi`, `vi`
 ## Server
 
 ----------------------------------
 
-### prefix <prefix>
+### prefix \<prefix\>
 
 Changes the prefix for a server
 
@@ -884,7 +884,7 @@ See all the bots in this server sorted by their join date
 ### humans
 
 Sends all the humans of this server sorted by their join date
-### emoji <task> <emoji_name>
+### emoji \<task\> \<emoji_name\>
 
 Adds a emoji from https://emoji.gg to your server
 
@@ -903,7 +903,7 @@ Shows the amount of badges in the server. Kind of a useless command.
 Shows the content of a tag
 
 ***Aliases:*** `tg`
-### tags <member>
+### tags \<member\>
 
 Show all tags of a user
 
@@ -917,62 +917,62 @@ Show all tags of a user
 See your typing speed
 
 ***Aliases:*** `trc`
-### randomcase <inp>
+### randomcase \<inp\>
 
 Converts the given input to a random case<br><br>For example "hello my name is wasi" can become "hELlO mY NamE is WaSI"
-### hastebin <data>
+### hastebin \<data\>
 
 Pastes the given data to hastebin and returns the link
-### spoiler <text>
+### spoiler \<text\>
 
 Spoilers a text letter by letter
-### reverse <text>
+### reverse \<text\>
 
 Reverses a text
-### boxspoilerrepeat <width> <height> <text>
+### boxspoilerrepeat \<width\> \<height\> \<text\>
 
 Box shaped spoilers and repeats a text
 
 ***Aliases:*** `bsr`
-### repeat <amount> <text>
+### repeat \<amount\> \<text\>
 
 Repeats a text
-### morse <text>
+### morse \<text\>
 
 Morse code :nerd:
-### unmorse <text>
+### unmorse \<text\>
 
 English to morse
-### abbreviations <text>
+### abbreviations \<text\>
 
 See the meaning of a texting abbreviation<br><br>Like "idk" means "I don't know"
 
 ***Aliases:*** `avs`, `abs`, `whatdoesitmeanwdim`
-### texttospeech <lang> <text>
+### texttospeech \<lang\> \<text\>
 
 Converts some text to speech (TTS)
 
 ***Aliases:*** `tts`
-### charinfo <characters>
+### charinfo \<characters\>
 
 Sends information about a character 🤓
 
 ***Aliases:*** `chrinf`, `unicode`, `characterinfo`
-### emojify <text>
+### emojify \<text\>
 
 Emojify a text
 
 ***Aliases:*** `fancy`, `emf`, `banner`
-### charactercount <text>
+### charactercount \<text\>
 
 ***Aliases:*** `cc`, `charcount`
-### uwuify <text>
+### uwuify \<text\>
 
 uwuifies a given text
 
 ***Aliases:*** `uwu`
 ### ascii [text]
-### zalgo <message>
+### zalgo \<message\>
 
 Ỉ s̰hͨo̹u̳lͪd͆ r͈͍e͓̬a͓͜lͨ̈l̘̇y̡͟ h͚͆a̵͢v͐͑eͦ̓ i͋̍̕n̵̰ͤs͖̟̟t͔ͤ̉ǎ͓͐ḻ̪ͨl̦͒̂ḙ͕͉d͏̖̏ ṡ̢ͬö̹͗m̬͔̌e̵̤͕ a̸̫͓͗n̹ͥ̓͋t̴͍͊̍i̝̿̾̕v̪̈̈͜i̷̞̋̄r̦̅́͡u͓̎̀̿s̖̜̉͌...
 ## TicTacToe
@@ -986,10 +986,10 @@ Ỉ s̰hͨo̹u̳lͪd͆ r͈͍e͓̬a͓͜lͨ̈l̘̇y̡͟ h͚͆a̵͢v͐͑eͦ̓ i͋̕
 
 ----------------------------------
 
-### remind <time> <text>
+### remind \<time\> \<text\>
 
 Remind you to do something after the specified time.
-### timeset <timezone>
+### timeset \<timezone\>
 
 Set your time zone to be used in the time command
 
@@ -1034,17 +1034,17 @@ See your or another users spotify info
 
 ----------------------------------
 
-### unshorten <url>
+### unshorten \<url\>
 
 Got a shortened link? bit.ly? use this command to un shorten the link!<br><br>Does not work for website that do not redirect you to the long url directly.
 
 ***Aliases:*** `redirect`, `unshort`, `us`
-### id <snowflake_id>
+### id \<snowflake_id\>
 
 Show the date a snowflake ID was created
 
 ***Aliases:*** `snowflake`, `snf`
-### idinfo <snowflake_id>
+### idinfo \<snowflake_id\>
 
 Show all available data about a snowflake ID
 
@@ -1054,21 +1054,21 @@ Show all available data about a snowflake ID
 Parses a token and sends who the token is for<br><br>The token can be provided in the message or the message can be a reply to another message containing the token
 
 ***Aliases:*** `pt`
-### redirects <url>
+### redirects \<url\>
 
 Sends all the websites a certain websites redirects to
 
 ***Aliases:*** `rd`
-### embed <embed_json>
+### embed \<embed_json\>
 ### dm [message]
 
 Sends you a direct message containing the message specified
-### getusers <role>
+### getusers \<role\>
 
 Sends the names of all the people in the role specified
 
 ***Aliases:*** `members`
-### tos <term>
+### tos \<term\>
 
 Searches discord terms of service
 ### dice
